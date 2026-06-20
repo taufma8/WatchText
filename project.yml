@@ -33,7 +33,7 @@ targets:
       - sdk: MessageUI.framework
 
   WatchTextWatch:
-    type: watchos.application
+    type: application
     platform: watchOS
     deploymentTarget: "10.0"
     sources:
